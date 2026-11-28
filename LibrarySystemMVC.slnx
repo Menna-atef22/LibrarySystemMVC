@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LibrarySystemMVC.BLL/LibrarySystemMVC.BLL.csproj" />
+  <Project Path="LibrarySystemMVC.DAL/LibrarySystemMVC.DAL.csproj" />
+  <Project Path="LibrarySystemMVC.PL/LibrarySystemMVC.PL.csproj" />
+</Solution>
