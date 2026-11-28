@@ -13,6 +13,14 @@ namespace LibrarySystemMVC.PL
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
+            if (!app.Environment.IsDevelopment())
+            {
+                app.UseExceptionHandler("/Home/ServerError");
+                // The default HSTS value is 30 days.
+                app.UseHsts();
+            }
+
+            app.UseStatusCodePagesWithReExecute("/Home/StatusCode", "?code={0}");
             app.UseHttpsRedirection();
             app.UseRouting();
 
